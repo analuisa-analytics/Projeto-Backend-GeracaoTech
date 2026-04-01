@@ -42,21 +42,17 @@ npm install
 3. Configure as variáveis de ambiente
 
 Crie um arquivo .env na raiz do projeto com as configurações do banco:
-
+```
 DB_HOST=seu_host
 DB_PORT=sua_porta
 DB_NAME=seu_banco
 DB_USER=seu_usuario
 DB_PASS=sua_senha
 JWT_SECRET=sua_chave_jwt
-
-Dica: Pode usar .env.example como modelo, se disponível.
+```
 
 4. Inicialize o banco de dados
 
-Configure as migrations e execute:
-
-npx sequelize db:migrate
 
 ## Uso
 Iniciar o servidor em modo de desenvolvimento:
@@ -92,16 +88,14 @@ Este backend oferece:
 
 Se quiser contribuir com melhorias, siga estes passos:
 
-Faça fork do repositório
-
-Crie uma branch com a sua feature:
-
+- Faça fork do repositório
+- Crie uma branch com a sua feature:
+```
 git checkout -b feature/nova-funcionalidade
-Faça commits com boas mensagens
-Envie um pull request
+```
+- Faça commits 
+- Envie um pull request
 
-Todo tipo de melhoria em cobertura de testes, documentação ou novas features é muito bem‑vindo! 
-
-📄 Licença
+## Licença
 
 Este projeto utiliza a licença padrão ISC, conforme especificado no arquivo package.json.
